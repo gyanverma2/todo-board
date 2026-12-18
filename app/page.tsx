@@ -5,7 +5,6 @@ export default function Home() {
     <main>
       <h1>Todo Board</h1>
       <Link href="/todos">Open your todos</Link>
-      <Link href="/about">About</Link>
     </main>
   );
 }

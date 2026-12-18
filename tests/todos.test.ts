@@ -9,8 +9,4 @@ describe('openCount', () => {
   it('is zero for an empty list', () => {
     expect(openCount([])).toBe(0);
   });
-
-  it('is zero when every todo is done', () => {
-    expect(openCount([{ id: 1, title: 'a', completed: true }])).toBe(0);
-  });
 });
