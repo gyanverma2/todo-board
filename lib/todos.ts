@@ -23,3 +23,7 @@ export async function addTodo(title: string): Promise<Todo> {
 export function openCount(todos: Todo[]): number {
   return todos.filter(t => !t.completed).length;
 }
+
+export function doneCount(todos: Todo[]): number {
+  return todos.filter(t => t.completed).length;
+}
